@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for Yaduvanshi Construction — Residential & Commercial Developments.">
+  <meta name="robots" content="noindex, follow">
+  <title>Privacy Policy — Yaduvanshi Construction</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f5f2;
+      --surface: #ffffff;
+      --alt: #edeae4;
+      --primary: #0f172a;
+      --accent: #a6824b;
+      --accent-hover: #8e6d3b;
+      --accent-soft: #f5efe3;
+      --ink: #1e293b;
+      --muted: #526074;
+      --line: #dce1e8;
+      --display: "Cormorant Garamond", Georgia, serif;
+      --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --footer-bg: #090e1a;
+      --footer-hover: #d7bc8f;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { color: var(--accent-hover); }
+    .container { width: min(860px, calc(100% - 2.25rem)); margin: 0 auto; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .topbar-inner {
+      width: min(1140px, calc(100% - 2.25rem));
+      margin: 0 auto;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .brand {
+      font-family: var(--display);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: -0.01em;
+    }
+    .back-link {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--muted);
+      padding: 0.45rem 0.95rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--surface);
+      transition: border-color 180ms ease, color 180ms ease;
+    }
+    .back-link:hover { border-color: var(--accent); color: var(--primary); }
+    main { flex: 1; padding: clamp(2.5rem, 6vw, 4.5rem) 0; }
+    .kicker {
+      margin: 0;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h1 {
+      margin: 0.45rem 0 0;
+      font-family: var(--display);
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      line-height: 1.1;
+      color: var(--primary);
+    }
+    .updated { margin: 0.65rem 0 0; font-size: 0.88rem; color: var(--muted); }
+    .legal-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin: 1.5rem 0 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .legal-tabs a {
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--muted);
+      transition: 180ms ease;
+    }
+    .legal-tabs a:hover { border-color: var(--accent); color: var(--primary); }
+    .legal-tabs a.is-active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: clamp(1.5rem, 4vw, 2.5rem);
+    }
+    .card > p:first-child { margin-top: 0; }
+    h2 {
+      margin: 2rem 0 0.6rem;
+      font-family: var(--display);
+      font-size: 1.38rem;
+      line-height: 1.25;
+      color: var(--primary);
+    }
+    p, li { color: var(--ink); font-size: 0.96rem; }
+    ul { margin: 0.5rem 0 1rem; padding-left: 1.25rem; display: grid; gap: 0.4rem; }
+    .card a { text-decoration: underline; }
+    .callout {
+      margin-top: 1.75rem;
+      padding: 1rem 1.25rem;
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      font-size: 0.88rem;
+      color: var(--ink);
+    }
+    .demo-banner {
+      margin-bottom: 1.5rem;
+      padding: 0.85rem 1.15rem;
+      background: var(--alt);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .demo-banner strong { color: var(--primary); }
+    .demo-banner a { text-decoration: underline; font-weight: 600; }
+    footer.site-foot {
+      margin-top: auto;
+      padding: 1.9rem 0;
+      background: var(--footer-bg);
+      color: rgba(255, 255, 255, 0.74);
+      font-size: 0.82rem;
+    }
+    .foot-inner {
+      width: min(1140px, calc(100% - 2.25rem));
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.9rem 1.75rem;
+    }
+    .foot-brand {
+      font-family: var(--display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.2rem; }
+    .foot-links a { color: rgba(255, 255, 255, 0.76); }
+    .foot-links a:hover { color: var(--footer-hover); }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="index.html" class="brand">Yaduvanshi Construction</a>
+      <a href="index.html" class="back-link">&larr; Back to Home</a>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <p class="kicker">Legal &middot; Privacy</p>
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated: December 30, 2026 &middot; Yaduvanshi Construction &bull; Boisar, Maharashtra, India</p>
+
+      <nav class="legal-tabs" aria-label="Legal documents">
+        <a href="privacy.html" class="is-active" aria-current="page">Privacy Policy</a>
+          <a href="cookies.html">Cookie Policy</a>
+          <a href="refund.html">Refund Policy</a>
+          <a href="terms.html">Terms &amp; Conditions</a>
+      </nav>
+
+      <div class="demo-banner">
+        <strong>Concept Demo Notice:</strong> Sample / placeholder contact details and project illustrations are displayed while final business details are confirmed.
+      </div>
+
+      <article class="card">
+        <p>Yaduvanshi Construction (&ldquo;we&rdquo;, &ldquo;us&rdquo;) values your privacy. This Privacy Policy explains how information shared through this website is handled when you browse our services or submit an inquiry.</p>
+        <h2>1. Information We May Receive</h2>
+        <p>When you fill out an inquiry or booking form on this website, you may voluntarily provide your name, phone number, email address, unit preference (1 BHK, 2 BHK, or Commercial Shop), and site-visit inquiry notes.</p>
+        <h2>2. How Information Is Used</h2>
+        <ul>
+          <li>To schedule site visits, share sample floor plans or brochures, and follow up on residential or commercial unit inquiries.</li>
+          <li>To respond to questions regarding pricing, schedules, or availability.</li>
+          <li>We do not sell, rent, or trade your personal details to third parties.</li>
+        </ul>
+        <h2>3. Demo &amp; Client-Side Handling</h2>
+        <p>As a front-end concept demonstration, form submissions on this site are validated locally in your browser and are not stored in a remote database unless connected by the business owner to a form provider (such as Web3Forms, email, or WhatsApp).</p>
+        <h2>4. Third-Party Services</h2>
+        <ul>
+          <li><strong>Hosting Provider (Vercel / GitHub Pages):</strong> Serves this website and may process standard server logs (such as IP address and browser agent) for reliability and security.</li>
+          <li><strong>Google Fonts:</strong> Delivers web typography for clear rendering across devices.</li>
+        </ul>
+        <h2>5. Your Rights (India &mdash; DPDP Act, 2023)</h2>
+        <p>You may request access to, correction of, or deletion of personal information you have submitted by emailing <a href="mailto:info@yaduvanshiconstruction.example">info@yaduvanshiconstruction.example</a>.</p>
+        <h2>6. Policy Updates</h2>
+        <p>Updates to this Privacy Policy will be posted on this page with an updated effective date.</p>
+        <div class="callout">
+          <strong>Yaduvanshi Construction</strong> &middot; Residential & Commercial Developments &middot; Boisar, Maharashtra, India<br>
+          Contact: <a href="mailto:info@yaduvanshiconstruction.example">info@yaduvanshiconstruction.example</a><br>Phone placeholder: 84XXXXXXX2 (to be updated prior to live launch)
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-foot">
+    <div class="foot-inner">
+      <span class="foot-brand">Yaduvanshi Construction</span>
+      <nav class="foot-links" aria-label="Legal links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="cookies.html">Cookie Policy</a>
+        <a href="refund.html">Refund Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </nav>
+      <span>&copy; 2026 Yaduvanshi Construction</span>
+    </div>
+  </footer>
+</body>
+</html>

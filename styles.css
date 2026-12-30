@@ -1114,3 +1114,25 @@ textarea {
     width: 100%;
   }
 }
+
+
+/* Legal Links */
+.footer-legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.35rem;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.72);
+}
+.footer-legal-links a {
+  color: rgba(255, 255, 255, 0.72);
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+.footer-legal-links a:hover {
+  color: #d7bc8f;
+}
